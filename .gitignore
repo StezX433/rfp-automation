@@ -1,0 +1,44 @@
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Virtual Environment (NEVER commit) ───────────────────────────────────────
+venv/
+env/
+.venv/
+Scripts/
+Include/
+Lib/
+pyvenv.cfg
+share/
+
+# ── Environment & Secrets (NEVER commit) ─────────────────────────────────────
+.env
+
+# ── Vector Store (large binary — regenerate via database.py) ─────────────────
+chromadb_storage/
+
+# ── Audit & Logs (sensitive operational data) ────────────────────────────────
+logs/
+*.log
+*.db
+
+# ── Generated Output ─────────────────────────────────────────────────────────
+output/
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
